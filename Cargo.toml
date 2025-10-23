@@ -1,0 +1,13 @@
+[package]
+name = "template"
+version = "0.1.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+burn = { version = "0.18.0", features = ["cuda",  "train", "vision"] }
+burn-cuda = "0.18.0"
+clap = { version = "4.5.50", features = ["derive"] }
+image = "0.25.8"
+rand = "0.9.2"
